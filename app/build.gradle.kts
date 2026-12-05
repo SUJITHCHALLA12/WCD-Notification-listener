@@ -92,8 +92,7 @@ dependencies {
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.coroutines.core)
 
-// SQLCipher (Encrypted DB)
-    implementation(libs.sqlcipher)
+// SQLite framework used by Room (the database itself is not encrypted)
     implementation("androidx.sqlite:sqlite:2.4.0")
 // Lifecycle
     implementation(libs.lifecycle.viewmodel.ktx)

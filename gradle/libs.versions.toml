@@ -9,7 +9,6 @@ lifecycleRuntimeKtx = "2.6.2"
 kotlin = "1.9.22"
 ksp = "1.9.22-1.0.17"
 coroutines = "1.7.3"
-sqlcipher = "4.5.4"
 lifecycle = "2.6.2"
 recyclerview = "1.3.2"
 itext = "7.2.5"
@@ -36,7 +35,6 @@ room-ktx = { module = "androidx.room:room-ktx", version.ref = "room"}
 room-compiler = { module = "androidx.room:room-compiler", version.ref = "room"}
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines"}
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines"}
-sqlcipher = { module = "net.zetetic:android-database-sqlcipher", version.ref = "sqlcipher"}
 lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle"}
 lifecycle-livedata-ktx = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "lifecycle"}
 recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview"}
