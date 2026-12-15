@@ -32,6 +32,18 @@
         <activity android:name=".ui.chat.ChatActivity" />
         <activity android:name=".ui.auth.PinActivity" />
         <activity android:name=".ui.developer.DeveloperInfoActivity" />
+        <activity android:name=".ui.settings.SettingsActivity" />
+
+        <!-- Shares CSV exports from cache/exports via the share sheet (#12). -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
 
         <!-- Primary Notification Listener -->
         <service
