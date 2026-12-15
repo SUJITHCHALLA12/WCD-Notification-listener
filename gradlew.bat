@@ -71,10 +71,14 @@ goto fail
 @rem Setup the command line
 
 set CLASSPATH=
+@rem The wrapper jar normally lives in gradle\wrapper\, but this repo was
+@rem uploaded flat and the jar sits at the root; accept either location.
+set WRAPPER_JAR=%APP_HOME%\gradle\wrapper\gradle-wrapper.jar
+if not exist "%WRAPPER_JAR%" if exist "%APP_HOME%\gradle-wrapper.jar" set WRAPPER_JAR=%APP_HOME%\gradle-wrapper.jar
 
 
 @rem Execute Gradle
-"%JAVA_EXE%" %DEFAULT_JVM_OPTS% %JAVA_OPTS% %GRADLE_OPTS% "-Dorg.gradle.appname=%APP_BASE_NAME%" -classpath "%CLASSPATH%" -jar "%APP_HOME%\gradle\wrapper\gradle-wrapper.jar" %*
+"%JAVA_EXE%" %DEFAULT_JVM_OPTS% %JAVA_OPTS% %GRADLE_OPTS% "-Dorg.gradle.appname=%APP_BASE_NAME%" -classpath "%CLASSPATH%" -jar "%WRAPPER_JAR%" %*
 
 :end
 @rem End local scope for the variables with windows NT shell
