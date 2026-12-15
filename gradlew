@@ -210,10 +210,18 @@ DEFAULT_JVM_OPTS='"-Xmx64m" "-Xms64m"'
 #   * For example: A user cannot expect ${Hostname} to be expanded, as it is an environment variable and will be
 #     treated as '${Hostname}' itself on the command line.
 
+# The wrapper jar normally lives in gradle/wrapper/, but this repo was
+# uploaded flat and the jar sits at the root; accept either location so a
+# fresh clone's ./gradlew works.
+WRAPPER_JAR="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+if [ ! -f "$WRAPPER_JAR" ] && [ -f "$APP_HOME/gradle-wrapper.jar" ]; then
+    WRAPPER_JAR="$APP_HOME/gradle-wrapper.jar"
+fi
+
 set -- \
         "-Dorg.gradle.appname=$APP_BASE_NAME" \
         -classpath "$CLASSPATH" \
-        -jar "$APP_HOME/gradle/wrapper/gradle-wrapper.jar" \
+        -jar "$WRAPPER_JAR" \
         "$@"
 
 # Stop when "xargs" is not available.
