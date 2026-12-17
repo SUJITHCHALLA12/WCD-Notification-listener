@@ -95,7 +95,7 @@ shortcuts to the relevant system settings screens.
 - 📱 Mobile-first design built on AndroidX
 - 🔕 App ignore list — stop capturing WhatsApp or WhatsApp Business from Settings
 - 📤 CSV export of captured notifications (save or share, with date ranges)
-- 🧪 JVM unit tests for the notification parser, run in CI on every PR
+- 🧪 JVM unit tests for the notification parser and CSV exporter (`./gradlew :app:testDebugUnitTest`)
 
 ---
 
